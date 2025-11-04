@@ -33,7 +33,11 @@ public class ScreenshotHandler : MonoBehaviour
     [System.NonSerialized] public string latestFile = "";
     public Image prevImg;
 
-    
+    private void Start()
+    {
+        //InvokeRepeating("CheckIfNewPhoto", 1f, 0.5f);
+    }
+
     void LateUpdate()
     {        
         //if (Input.GetKeyDown(KeyCode.Space))
@@ -52,7 +56,8 @@ public class ScreenshotHandler : MonoBehaviour
     public void CheckIfNewPhoto()
     {
         //string directoryPath = Application.dataPath + "/../Builds/VISA AR Photobooth/Photos";
-        string directoryPath = "C:/CUP/GUT_Nexus_AR_Photobooth/Gut_Nexus_AR_Photobooth/Photos";
+        //string directoryPath = "C:/CUP/GUT_Nexus_AR_Photobooth/Gut_Nexus_AR_Photobooth/Photos";
+        string directoryPath = Application.dataPath + "/../Photos";
         //C:/CUP/GUT_Nexus_AR_Photobooth/Gut_Nexus_AR_Photobooth/Photos
         //string directoryPath = "C:\\Users\\iamsh\\Documents\\GitHub\\VISA_AR_Photobooth\\VISA AR Photobooth\\Photos";
         if (!Directory.Exists(directoryPath))

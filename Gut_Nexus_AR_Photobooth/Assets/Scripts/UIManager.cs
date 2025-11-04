@@ -28,6 +28,7 @@ public class UIManager : MonoBehaviour
     public GameObject prevImage;
 
     public float placeLen = 0.5f;
+
     /*void Start()
     {
         instance = this;
